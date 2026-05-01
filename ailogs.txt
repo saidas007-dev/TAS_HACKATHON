@@ -1,0 +1,540 @@
+agentic-service-1  | Traceback (most recent call last):
+agentic-service-1  |   File "/usr/local/bin/uvicorn", line 8, in <module>
+agentic-service-1  |     sys.exit(main())
+agentic-service-1  |              ^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+agentic-service-1  |     return self.main(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1435, in main
+agentic-service-1  |     rv = self.invoke(ctx)
+agentic-service-1  |          ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+agentic-service-1  |     return ctx.invoke(self.callback, **ctx.params)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+agentic-service-1  |     return callback(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+agentic-service-1  |     run(
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+agentic-service-1  |     server.run()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+agentic-service-1  |     return asyncio.run(self.serve(sockets=sockets))
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+agentic-service-1  |     return runner.run(main)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+agentic-service-1  |     return self._loop.run_until_complete(task)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+agentic-service-1  |     await self._serve(sockets)
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+agentic-service-1  |     config.load()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+agentic-service-1  |     self.loaded_app = import_from_string(self.app)
+agentic-service-1  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+agentic-service-1  |     module = importlib.import_module(module_str)
+agentic-service-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+agentic-service-1  |     return _bootstrap._gcd_import(name[level:], package, level)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+agentic-service-1  |   File "/app/app/main.py", line 20, in <module>
+agentic-service-1  |     from .rentpi_pb2_grpc import AnalyticsServiceStub
+agentic-service-1  |   File "/app/app/rentpi_pb2_grpc.py", line 6, in <module>
+agentic-service-1  |     from proto import rentpi_pb2 as proto_dot_rentpi__pb2
+agentic-service-1  | ImportError: cannot import name 'rentpi_pb2' from 'proto' (/usr/local/lib/python3.12/site-packages/proto/__init__.py)
+agentic-service-1  | Traceback (most recent call last):
+agentic-service-1  |   File "/usr/local/bin/uvicorn", line 8, in <module>
+agentic-service-1  |     sys.exit(main())
+agentic-service-1  |              ^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+agentic-service-1  |     return self.main(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1435, in main
+agentic-service-1  |     rv = self.invoke(ctx)
+agentic-service-1  |          ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+agentic-service-1  |     return ctx.invoke(self.callback, **ctx.params)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+agentic-service-1  |     return callback(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+agentic-service-1  |     run(
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+agentic-service-1  |     server.run()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+agentic-service-1  |     return asyncio.run(self.serve(sockets=sockets))
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+agentic-service-1  |     return runner.run(main)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+agentic-service-1  |     return self._loop.run_until_complete(task)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+agentic-service-1  |     await self._serve(sockets)
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+agentic-service-1  |     config.load()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+agentic-service-1  |     self.loaded_app = import_from_string(self.app)
+agentic-service-1  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+agentic-service-1  |     module = importlib.import_module(module_str)
+agentic-service-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+agentic-service-1  |     return _bootstrap._gcd_import(name[level:], package, level)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+agentic-service-1  |   File "/app/app/main.py", line 20, in <module>
+agentic-service-1  |     from .rentpi_pb2_grpc import AnalyticsServiceStub
+agentic-service-1  |   File "/app/app/rentpi_pb2_grpc.py", line 6, in <module>
+agentic-service-1  |     from proto import rentpi_pb2 as proto_dot_rentpi__pb2
+agentic-service-1  | ImportError: cannot import name 'rentpi_pb2' from 'proto' (/usr/local/lib/python3.12/site-packages/proto/__init__.py)
+agentic-service-1  | Traceback (most recent call last):
+agentic-service-1  |   File "/usr/local/bin/uvicorn", line 8, in <module>
+agentic-service-1  |     sys.exit(main())
+agentic-service-1  |              ^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+agentic-service-1  |     return self.main(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1435, in main
+agentic-service-1  |     rv = self.invoke(ctx)
+agentic-service-1  |          ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+agentic-service-1  |     return ctx.invoke(self.callback, **ctx.params)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+agentic-service-1  |     return callback(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+agentic-service-1  |     run(
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+agentic-service-1  |     server.run()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+agentic-service-1  |     return asyncio.run(self.serve(sockets=sockets))
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+agentic-service-1  |     return runner.run(main)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+agentic-service-1  |     return self._loop.run_until_complete(task)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+agentic-service-1  |     await self._serve(sockets)
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+agentic-service-1  |     config.load()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+agentic-service-1  |     self.loaded_app = import_from_string(self.app)
+agentic-service-1  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+agentic-service-1  |     module = importlib.import_module(module_str)
+agentic-service-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+agentic-service-1  |     return _bootstrap._gcd_import(name[level:], package, level)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+agentic-service-1  |   File "/app/app/main.py", line 20, in <module>
+agentic-service-1  |     from .rentpi_pb2_grpc import AnalyticsServiceStub
+agentic-service-1  |   File "/app/app/rentpi_pb2_grpc.py", line 6, in <module>
+agentic-service-1  |     from proto import rentpi_pb2 as proto_dot_rentpi__pb2
+agentic-service-1  | ImportError: cannot import name 'rentpi_pb2' from 'proto' (/usr/local/lib/python3.12/site-packages/proto/__init__.py)
+agentic-service-1  | Traceback (most recent call last):
+agentic-service-1  |   File "/usr/local/bin/uvicorn", line 8, in <module>
+agentic-service-1  |     sys.exit(main())
+agentic-service-1  |              ^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+agentic-service-1  |     return self.main(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1435, in main
+agentic-service-1  |     rv = self.invoke(ctx)
+agentic-service-1  |          ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+agentic-service-1  |     return ctx.invoke(self.callback, **ctx.params)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+agentic-service-1  |     return callback(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+agentic-service-1  |     run(
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+agentic-service-1  |     server.run()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+agentic-service-1  |     return asyncio.run(self.serve(sockets=sockets))
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+agentic-service-1  |     return runner.run(main)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+agentic-service-1  |     return self._loop.run_until_complete(task)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+agentic-service-1  |     await self._serve(sockets)
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+agentic-service-1  |     config.load()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+agentic-service-1  |     self.loaded_app = import_from_string(self.app)
+agentic-service-1  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+agentic-service-1  |     module = importlib.import_module(module_str)
+agentic-service-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+agentic-service-1  |     return _bootstrap._gcd_import(name[level:], package, level)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+agentic-service-1  |   File "/app/app/main.py", line 20, in <module>
+agentic-service-1  |     from .rentpi_pb2_grpc import AnalyticsServiceStub
+agentic-service-1  |   File "/app/app/rentpi_pb2_grpc.py", line 6, in <module>
+agentic-service-1  |     from proto import rentpi_pb2 as proto_dot_rentpi__pb2
+agentic-service-1  | ImportError: cannot import name 'rentpi_pb2' from 'proto' (/usr/local/lib/python3.12/site-packages/proto/__init__.py)
+agentic-service-1  | Traceback (most recent call last):
+agentic-service-1  |   File "/usr/local/bin/uvicorn", line 8, in <module>
+agentic-service-1  |     sys.exit(main())
+agentic-service-1  |              ^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+agentic-service-1  |     return self.main(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1435, in main
+agentic-service-1  |     rv = self.invoke(ctx)
+agentic-service-1  |          ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+agentic-service-1  |     return ctx.invoke(self.callback, **ctx.params)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+agentic-service-1  |     return callback(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+agentic-service-1  |     run(
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+agentic-service-1  |     server.run()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+agentic-service-1  |     return asyncio.run(self.serve(sockets=sockets))
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+agentic-service-1  |     return runner.run(main)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+agentic-service-1  |     return self._loop.run_until_complete(task)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+agentic-service-1  |     await self._serve(sockets)
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+agentic-service-1  |     config.load()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+agentic-service-1  |     self.loaded_app = import_from_string(self.app)
+agentic-service-1  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+agentic-service-1  |     module = importlib.import_module(module_str)
+agentic-service-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+agentic-service-1  |     return _bootstrap._gcd_import(name[level:], package, level)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+agentic-service-1  |   File "/app/app/main.py", line 20, in <module>
+agentic-service-1  |     from .rentpi_pb2_grpc import AnalyticsServiceStub
+agentic-service-1  |   File "/app/app/rentpi_pb2_grpc.py", line 6, in <module>
+agentic-service-1  |     from proto import rentpi_pb2 as proto_dot_rentpi__pb2
+agentic-service-1  | ImportError: cannot import name 'rentpi_pb2' from 'proto' (/usr/local/lib/python3.12/site-packages/proto/__init__.py)
+agentic-service-1  | Traceback (most recent call last):
+agentic-service-1  |   File "/usr/local/bin/uvicorn", line 8, in <module>
+agentic-service-1  |     sys.exit(main())
+agentic-service-1  |              ^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+agentic-service-1  |     return self.main(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1435, in main
+agentic-service-1  |     rv = self.invoke(ctx)
+agentic-service-1  |          ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+agentic-service-1  |     return ctx.invoke(self.callback, **ctx.params)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+agentic-service-1  |     return callback(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+agentic-service-1  |     run(
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+agentic-service-1  |     server.run()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+agentic-service-1  |     return asyncio.run(self.serve(sockets=sockets))
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+agentic-service-1  |     return runner.run(main)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+agentic-service-1  |     return self._loop.run_until_complete(task)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+agentic-service-1  |     await self._serve(sockets)
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+agentic-service-1  |     config.load()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+agentic-service-1  |     self.loaded_app = import_from_string(self.app)
+agentic-service-1  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+agentic-service-1  |     module = importlib.import_module(module_str)
+agentic-service-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+agentic-service-1  |     return _bootstrap._gcd_import(name[level:], package, level)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+agentic-service-1  |   File "/app/app/main.py", line 20, in <module>
+agentic-service-1  |     from .rentpi_pb2_grpc import AnalyticsServiceStub
+agentic-service-1  |   File "/app/app/rentpi_pb2_grpc.py", line 6, in <module>
+agentic-service-1  |     from proto import rentpi_pb2 as proto_dot_rentpi__pb2
+agentic-service-1  | ImportError: cannot import name 'rentpi_pb2' from 'proto' (/usr/local/lib/python3.12/site-packages/proto/__init__.py)
+agentic-service-1  | Traceback (most recent call last):
+agentic-service-1  |   File "/usr/local/bin/uvicorn", line 8, in <module>
+agentic-service-1  |     sys.exit(main())
+agentic-service-1  |              ^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+agentic-service-1  |     return self.main(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1435, in main
+agentic-service-1  |     rv = self.invoke(ctx)
+agentic-service-1  |          ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+agentic-service-1  |     return ctx.invoke(self.callback, **ctx.params)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+agentic-service-1  |     return callback(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+agentic-service-1  |     run(
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+agentic-service-1  |     server.run()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+agentic-service-1  |     return asyncio.run(self.serve(sockets=sockets))
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+agentic-service-1  |     return runner.run(main)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+agentic-service-1  |     return self._loop.run_until_complete(task)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+agentic-service-1  |     await self._serve(sockets)
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+agentic-service-1  |     config.load()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+agentic-service-1  |     self.loaded_app = import_from_string(self.app)
+agentic-service-1  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+agentic-service-1  |     module = importlib.import_module(module_str)
+agentic-service-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+agentic-service-1  |     return _bootstrap._gcd_import(name[level:], package, level)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+agentic-service-1  |   File "/app/app/main.py", line 20, in <module>
+agentic-service-1  |     from .rentpi_pb2_grpc import AnalyticsServiceStub
+agentic-service-1  |   File "/app/app/rentpi_pb2_grpc.py", line 6, in <module>
+agentic-service-1  |     from proto import rentpi_pb2 as proto_dot_rentpi__pb2
+agentic-service-1  | ImportError: cannot import name 'rentpi_pb2' from 'proto' (/usr/local/lib/python3.12/site-packages/proto/__init__.py)
+agentic-service-1  | Traceback (most recent call last):
+agentic-service-1  |   File "/usr/local/bin/uvicorn", line 8, in <module>
+agentic-service-1  |     sys.exit(main())
+agentic-service-1  |              ^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+agentic-service-1  |     return self.main(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1435, in main
+agentic-service-1  |     rv = self.invoke(ctx)
+agentic-service-1  |          ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+agentic-service-1  |     return ctx.invoke(self.callback, **ctx.params)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+agentic-service-1  |     return callback(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+agentic-service-1  |     run(
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+agentic-service-1  |     server.run()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+agentic-service-1  |     return asyncio.run(self.serve(sockets=sockets))
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+agentic-service-1  |     return runner.run(main)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+agentic-service-1  |     return self._loop.run_until_complete(task)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+agentic-service-1  |     await self._serve(sockets)
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+agentic-service-1  |     config.load()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+agentic-service-1  |     self.loaded_app = import_from_string(self.app)
+agentic-service-1  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+agentic-service-1  |     module = importlib.import_module(module_str)
+agentic-service-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+agentic-service-1  |     return _bootstrap._gcd_import(name[level:], package, level)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+agentic-service-1  |   File "/app/app/main.py", line 20, in <module>
+agentic-service-1  |     from .rentpi_pb2_grpc import AnalyticsServiceStub
+agentic-service-1  |   File "/app/app/rentpi_pb2_grpc.py", line 6, in <module>
+agentic-service-1  |     from proto import rentpi_pb2 as proto_dot_rentpi__pb2
+agentic-service-1  | ImportError: cannot import name 'rentpi_pb2' from 'proto' (/usr/local/lib/python3.12/site-packages/proto/__init__.py)
+agentic-service-1  | Traceback (most recent call last):
+agentic-service-1  |   File "/usr/local/bin/uvicorn", line 8, in <module>
+agentic-service-1  |     sys.exit(main())
+agentic-service-1  |              ^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+agentic-service-1  |     return self.main(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1435, in main
+agentic-service-1  |     rv = self.invoke(ctx)
+agentic-service-1  |          ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+agentic-service-1  |     return ctx.invoke(self.callback, **ctx.params)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+agentic-service-1  |     return callback(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+agentic-service-1  |     run(
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+agentic-service-1  |     server.run()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+agentic-service-1  |     return asyncio.run(self.serve(sockets=sockets))
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+agentic-service-1  |     return runner.run(main)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+agentic-service-1  |     return self._loop.run_until_complete(task)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+agentic-service-1  |     await self._serve(sockets)
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+agentic-service-1  |     config.load()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+agentic-service-1  |     self.loaded_app = import_from_string(self.app)
+agentic-service-1  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+agentic-service-1  |     module = importlib.import_module(module_str)
+agentic-service-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+agentic-service-1  |     return _bootstrap._gcd_import(name[level:], package, level)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+agentic-service-1  |   File "/app/app/main.py", line 20, in <module>
+agentic-service-1  |     from .rentpi_pb2_grpc import AnalyticsServiceStub
+agentic-service-1  |   File "/app/app/rentpi_pb2_grpc.py", line 6, in <module>
+agentic-service-1  |     from proto import rentpi_pb2 as proto_dot_rentpi__pb2
+agentic-service-1  | ImportError: cannot import name 'rentpi_pb2' from 'proto' (/usr/local/lib/python3.12/site-packages/proto/__init__.py)
+agentic-service-1  | Traceback (most recent call last):
+agentic-service-1  |   File "/usr/local/bin/uvicorn", line 8, in <module>
+agentic-service-1  |     sys.exit(main())
+agentic-service-1  |              ^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+agentic-service-1  |     return self.main(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1435, in main
+agentic-service-1  |     rv = self.invoke(ctx)
+agentic-service-1  |          ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+agentic-service-1  |     return ctx.invoke(self.callback, **ctx.params)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+agentic-service-1  |     return callback(*args, **kwargs)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+agentic-service-1  |     run(
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+agentic-service-1  |     server.run()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 65, in run
+agentic-service-1  |     return asyncio.run(self.serve(sockets=sockets))
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+agentic-service-1  |     return runner.run(main)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+agentic-service-1  |     return self._loop.run_until_complete(task)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+agentic-service-1  |     await self._serve(sockets)
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 76, in _serve
+agentic-service-1  |     config.load()
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/config.py", line 434, in load
+agentic-service-1  |     self.loaded_app = import_from_string(self.app)
+agentic-service-1  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+agentic-service-1  |     module = importlib.import_module(module_str)
+agentic-service-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+agentic-service-1  |     return _bootstrap._gcd_import(name[level:], package, level)
+agentic-service-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+agentic-service-1  |   File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+agentic-service-1  |   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+agentic-service-1  |   File "/app/app/main.py", line 20, in <module>
+agentic-service-1  |     from .rentpi_pb2_grpc import AnalyticsServiceStub
+agentic-service-1  |   File "/app/app/rentpi_pb2_grpc.py", line 6, in <module>
+agentic-service-1  |     from proto import rentpi_pb2 as proto_dot_rentpi__pb2
+agentic-service-1  | ImportError: cannot import name 'rentpi_pb2' from 'proto' (/usr/local/lib/python3.12/site-packages/proto/__init__.py)
